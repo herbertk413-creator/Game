@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herbert Gaming System</title>
+    <style>
+        /* ===== General Styles ===== */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+
+        /* ===== Header ===== */
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+
+        header h1 {
+            margin: 0;
+        }
+
+
+        nav {
+            margin-top: 10px;
+        }
+
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+
+        nav a:hover {
+            color: yellow;
+        }
+
+
+        /* ===== Sections ===== */
+        section {
+            padding: 40px 20px;
+        }
+
+
+        h2 {
+            color: #333;
+        }
+
+
+        p {
+            max-width: 600px;
+            margin: 10px auto;
+            line-height: 1.6;
+        }
+
+
+        img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 10px;
+            margin: 10px 0;
+        }
+
+
+        /* ===== Games Section ===== */
+        .games-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+
+        .game-card {
+            border: 2px solid #4CAF50;
+            border-radius: 10px;
+            width: 220px;
+            padding: 10px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            background-color: white;
+        }
+
+
+        .game-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+
+        .game-card button {
+            padding: 8px 12px;
+            margin-top: 10px;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+
+        .game-card button:hover {
+            background-color: #45a049;
+        }
+
+
+        /* ===== Footer ===== */
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 0;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+
+        /* ===== Responsive ===== */
+        @media (max-width: 600px) {
+            .games-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <!-- ===== Header ===== -->
+    <header>
+        <h1>Welcome to Herbert Gaming System</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#games">Games</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- ===== About Section ===== -->
+    <section id="about">
+        <h2>About Herbert Gaming System</h2>
+        <img src="herbert-logo.png" alt="Herbert Logo">
+        <p>
+            Herbert Gaming System is an exciting platform where you can play fun games, improve skills, 
+            and explore adventures. It's designed for all ages with interactive and fun gameplay.
+        </p>
+    </section>
+
+
+    <!-- ===== Games Section ===== -->
+    <section id="games">
+        <h2>Our Games</h2>
+        <div class="games-container">
+            <div class="game-card">
+                <img src="game1.jpg" alt="Adventure Game">
+                <p>Adventure Game</p>
+                <button onclick="playGame('Adventure Game')">Play</button>
+            </div>
+            <div class="game-card">
+                <img src="game2.jpg" alt="Puzzle Game">
+                <p>Puzzle Game</p>
+                <button onclick="playGame('Puzzle Game')">Play</button>
+            </div>
+            <div class="game-card">
+                <img src="game3.jpg" alt="Racing Game">
+                <p>Racing Game</p>
+                <button onclick="playGame('Racing Game')">Play</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== Contact Section ===== -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: support@herbertgames.com</p>
+        <p>Follow us on social media for updates!</p>
+    </section>
+
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>© 2026 Herbert Gaming System</p>
+    </footer>
+
+
+    <!-- ===== JS ===== -->
+    <script>
+        function playGame(gameName) {
+            alert("Launching " + gameName + " soon!");
+        }
+    </script>
+
+
+</body>
+</html>
